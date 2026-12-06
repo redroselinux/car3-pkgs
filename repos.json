@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://github.com/redroselinux/car3-pkgs/raw/refs/heads/main/all.json",
+    "official": true,
+    "description": "Main car repo",
+    "type": "foss"
+  },
+  {
+    "url": "https://github.com/redroselinux/car-propiertary-repo/raw/refs/heads/main/all.json",
+    "official": true,
+    "description": "Main propriertary repo",
+    "type": "prop"
+  }
+]
