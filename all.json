@@ -1,0 +1,1033 @@
+[
+    {
+        "checksum": "19a491bd1c4f23ffc5eb3a31b7e14f53978c2c6850384e68caae758dac55409b",
+        "dependencies": {
+            "zlib": "*"
+        },
+        "execute": [],
+        "package": "pcre2",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/pcre2.car.tar.zst",
+        "version": "10.47"
+    },
+    {
+        "checksum": "816c7d1b4af6e2572bb5c52dec67ae4d1d76ec16c3d4561ee0bd1d2136061cb9",
+        "dependencies": {},
+        "execute": [],
+        "package": "xorriso",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/xorriso.car.tar.zst",
+        "version": "1.5.6"
+    },
+    {
+        "checksum": "6541db479d808074f34b7f48951af4902856ea992c979bf55c51db5f720d87d8",
+        "dependencies": {},
+        "execute": [],
+        "package": "libiconv",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libiconv.car.tar.zst",
+        "version": "1.17"
+    },
+    {
+        "checksum": "e46370bc128c5e29af6edf8aa389abc68790a8bc965d03af824ef632be97ef91",
+        "dependencies": {},
+        "execute": [],
+        "package": "bison",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/bison.car.tar.zst",
+        "version": "3.8"
+    },
+    {
+        "checksum": "098afd90912d42928767ed2ddfea1e77217387b5c0f9295a81ce58387fcc76f7",
+        "dependencies": {
+            "[]": "*"
+        },
+        "execute": [],
+        "package": "example",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/example.car.tar.zst",
+        "version": "0.1"
+    },
+    {
+        "checksum": "f9a3f2e8a2bf9f0b10c28cfb069bb07f9be10dfa3941c7e09a9d0a5c6f4c8263",
+        "dependencies": {},
+        "execute": [],
+        "package": "expat",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/expat.car.tar.zst",
+        "version": "2.8.2"
+    },
+    {
+        "checksum": "d57700c46ce71e34f8004fcf154348e993b81f0f3fd210cd152cf66287817a7d",
+        "dependencies": {},
+        "execute": [],
+        "package": "libffi",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libffi.car.tar.zst",
+        "version": "3.4.6"
+    },
+    {
+        "checksum": "946d84d0c61aaf62474398667d9a7c56064587bdab55b92f3e3629716e7255e0",
+        "dependencies": {
+            "zlib": "*"
+        },
+        "execute": [],
+        "package": "libpng",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libpng.car.tar.zst",
+        "version": "1.6.58"
+    },
+    {
+        "checksum": "6b349c2f1d7afc8436e5ebb1df786f525e3572c858c78cc3f5d0d13ebf9e93a8",
+        "dependencies": {},
+        "execute": [],
+        "package": "util-linux",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/util-linux.car.tar.zst",
+        "version": "2.42.4"
+    },
+    {
+        "checksum": "2f5d04a592c48e434257402311df26c0eca0fcde9aa174e8369e7dc231c5e427",
+        "dependencies": {},
+        "execute": [],
+        "package": "nghttp2",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/nghttp2.car.tar.zst",
+        "version": "1.69.0"
+    },
+    {
+        "checksum": "8bd7e4fd41cac062316232e20fbf75958a4d5b13c27ab577deb132102c2db658",
+        "dependencies": {},
+        "execute": [],
+        "package": "nspr",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/nspr.car.tar.zst",
+        "version": "4.36"
+    },
+    {
+        "checksum": "5c25e21826e1088ae294cd01222bddc9db02bd4bd0a4e7902d70f3921a28db93",
+        "dependencies": {},
+        "execute": [],
+        "package": "libxcrypt",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libxcrypt.car.tar.zst",
+        "version": "4.5.2"
+    },
+    {
+        "checksum": "95a9f14bfcc558c332214a43dfe2030de905ea66a9d44e7009fff6e84e6133f6",
+        "dependencies": {},
+        "execute": [],
+        "package": "m4",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/m4.car.tar.zst",
+        "version": "1.4.19"
+    },
+    {
+        "checksum": "9b47ed9e6fad8151ce29d69520c4167d20863315ce1d5aa09a51dc56e6ece527",
+        "dependencies": {
+            "ncurses": "*"
+        },
+        "execute": [],
+        "package": "procps-ng",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/procps-ng.car.tar.zst",
+        "version": "4.0.4"
+    },
+    {
+        "checksum": "a761f88daf6446c5df2279bdb1875b2eff00e3a42c798bfd146be24ebe9527e3",
+        "dependencies": {},
+        "execute": [],
+        "package": "bool",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/bool.car.tar.zst",
+        "version": "0.2.2"
+    },
+    {
+        "checksum": "868f8af19cdae998704f5a072d03310d5c52761e7c79e5ff1c1dbe09b947e9ba",
+        "dependencies": {},
+        "execute": [],
+        "package": "openldap",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/openldap.car.tar.zst",
+        "version": "-v"
+    },
+    {
+        "checksum": "fe51539e92722946ac1ad97aab094c46bc984e6746542d6bd8e3a9799183bd82",
+        "dependencies": {},
+        "execute": [],
+        "package": "parted",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/parted.car.tar.zst",
+        "version": "3.6"
+    },
+    {
+        "checksum": "82bde741e69647a6f4f3eb999b25faa060f082e4c6162ba85b268917704b08e3",
+        "dependencies": {},
+        "execute": [],
+        "package": "linux-headers",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/linux-headers.car.tar.zst",
+        "version": "7.3.1"
+    },
+    {
+        "checksum": "934a856ec5983bc60a493798a58c71433d1ef8e3ea6d0bc5f9011613265c0b7c",
+        "dependencies": {
+            "libadwaita": "*"
+        },
+        "execute": [],
+        "package": "zenity",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/zenity.car.tar.zst",
+        "version": "4.2.1"
+    },
+    {
+        "checksum": "dfa1696e3d5cd28e8a3182faf6ade73a727f8c4acf99fd7192d83e5440ea941d",
+        "dependencies": {},
+        "execute": [],
+        "package": "nss",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/nss.car.tar.zst",
+        "version": "3.109"
+    },
+    {
+        "checksum": "97afca077af3907663e92bf4af0606aec3722c787af235c7253cc8ffcd36308c",
+        "dependencies": {},
+        "execute": [],
+        "package": "bzip2",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/bzip2.car.tar.zst",
+        "version": "1.0.8"
+    },
+    {
+        "checksum": "c0c83885c5b8257b30f34791da742213816368a858f42fd78221667a9047a62d",
+        "dependencies": {},
+        "execute": [],
+        "package": "coreutils",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/coreutils.car.tar.zst",
+        "version": "9.11"
+    },
+    {
+        "checksum": "14cf5f505b3cfab2072954fb6ed737e8f369664e407f8a47b317d98a6a857dc5",
+        "dependencies": {},
+        "execute": [],
+        "package": "binutils",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/binutils.car.tar.zst",
+        "version": "2.46.1"
+    },
+    {
+        "checksum": "0947578d3eff724b186ea0bb9d8c7df491ce0dac274c43a6a0ce364e876e4d78",
+        "dependencies": {},
+        "execute": [],
+        "package": "sharutils",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/sharutils.car.tar.zst",
+        "version": "4.15.2"
+    },
+    {
+        "checksum": "353f3f7578ce661b0f50bb8626dc4f078ed420000b164990f62bba9f1ac12845",
+        "dependencies": {},
+        "execute": [],
+        "package": "popt",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/popt.car.tar.zst",
+        "version": "1.19"
+    },
+    {
+        "checksum": "a5259fed33c62a5dbcbb9ee4fa295eecde0f67bd9e07fe6f09e9e09b94c848f2",
+        "dependencies": {},
+        "execute": [],
+        "package": "libcap",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libcap.car.tar.zst",
+        "version": "2.70"
+    },
+    {
+        "checksum": "c154ef32dceb0b7195918f0fbf38dca2347ebff7d08289c3857f4ebba6819bed",
+        "dependencies": {},
+        "execute": [],
+        "package": "nano",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/nano.car.tar.zst",
+        "version": "9.1"
+    },
+    {
+        "checksum": "86cdf68291af0d37bbc8293ac37e65f26e72e9a7c87dc8538026c7d4d4f5e9d5",
+        "dependencies": {},
+        "execute": [],
+        "package": "libelf",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libelf.car.tar.zst",
+        "version": "0.191"
+    },
+    {
+        "checksum": "d8b002bf2444851748b5c1084e2dcdc198fd76389198852c5548a443da0891dd",
+        "dependencies": {},
+        "execute": [],
+        "package": "e2fsprogs",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/e2fsprogs.car.tar.zst",
+        "version": "1.47.0"
+    },
+    {
+        "checksum": "c45539c5762c86ca390617bd71a136fbf70b1b75bd7e89c06974ad77927b6ef8",
+        "dependencies": {
+            "libidn2": "*"
+        },
+        "execute": [],
+        "package": "gnutls",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/gnutls.car.tar.zst",
+        "version": "3.8.3"
+    },
+    {
+        "checksum": "27612b93b84932a2c937941e7fc8bf569a9d226d46d675e8828da843bb17969e",
+        "dependencies": {},
+        "execute": [],
+        "package": "installer.static-e2fsprogs",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/installer.static-e2fsprogs.car.tar.zst",
+        "version": "1.47.0"
+    },
+    {
+        "checksum": "5b3858f1d539694d84646852378798f5950ea6a9701eab1c557d95269ff9c752",
+        "dependencies": {},
+        "execute": [],
+        "package": "wireless-regdb",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/wireless-regdb.car.tar.zst",
+        "version": "2026.05.30"
+    },
+    {
+        "checksum": "8b37c19bda1a0ddd491000083e69885729033977f8d6b1a4e2faed3a18524879",
+        "dependencies": {
+            "cmake": "*"
+        },
+        "execute": [],
+        "package": "libjpeg-turbo",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libjpeg-turbo.car.tar.zst",
+        "version": "3.1.4.1"
+    },
+    {
+        "checksum": "d2091fadcfcbd50e404e79b9b21fd4677668d8c6cc783fceeac392cca428838c",
+        "dependencies": {},
+        "execute": [],
+        "package": "attr",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/attr.car.tar.zst",
+        "version": "2.6.0"
+    },
+    {
+        "checksum": "16ed14046bcf51d7dd670f775b31cdc6e1bc3b0a2e448964038955b37e847d90",
+        "dependencies": {},
+        "execute": [],
+        "package": "newt",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/newt.car.tar.zst",
+        "version": "0.52.25"
+    },
+    {
+        "checksum": "672c0f97198e03b8e83c8caea2be6dfee9ec5cd834bb16af099ee1499d286375",
+        "dependencies": {},
+        "execute": [],
+        "package": "less",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/less.car.tar.zst",
+        "version": "704"
+    },
+    {
+        "checksum": "de2b31099df9c1929974a05b17f8e53e0406f2ccc27af70e2ce4840215d6d93d",
+        "dependencies": {},
+        "execute": [],
+        "package": "util-linux-libs-only",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/util-linux-libs-only.car.tar.zst",
+        "version": "2.42.3"
+    },
+    {
+        "checksum": "b52d44ee5f692dcc3355c8712a8bc96d89053f31a9365f4cfacf91b9634db024",
+        "dependencies": {},
+        "execute": [],
+        "package": "file",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/file.car.tar.zst",
+        "version": "5.45"
+    },
+    {
+        "checksum": "0c1565eb15e799f1f92f925d6ceb54fbbaede90ca9a80969155f0560f54cc189",
+        "dependencies": {},
+        "execute": [],
+        "package": "kmod",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/kmod.car.tar.zst",
+        "version": "34"
+    },
+    {
+        "checksum": "e64eaf8624d63fd6b2bd1c451ccf4e7f103f299fc640177d8c0efae03fdc4889",
+        "dependencies": {},
+        "execute": [],
+        "package": "mpfr",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/mpfr.car.tar.zst",
+        "version": "4.2.2"
+    },
+    {
+        "checksum": "0b53135249386f447467258b9e6d5905b82deee3efdc025465cd470ba31bd40a",
+        "dependencies": {},
+        "execute": [],
+        "package": "libpipeline",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libpipeline.car.tar.zst",
+        "version": "1.5.7"
+    },
+    {
+        "checksum": "982a38991547e4f23a84753f56ab0a0a1058df424b6a4b03334359bcc9aad5a4",
+        "dependencies": {},
+        "execute": [],
+        "package": "libtool",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libtool.car.tar.zst",
+        "version": "2.4.7"
+    },
+    {
+        "checksum": "9a1243d109095470b16e6d0d702617ed7633e267e98c40bcf05611ec9450c686",
+        "dependencies": {
+            "ncurses": "*"
+        },
+        "execute": [],
+        "package": "tack",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/tack.car.tar.zst",
+        "version": "1.10"
+    },
+    {
+        "checksum": "8b71b3b7a815268f8f0acc5f16cbf50fa21cdf222de7c5944f07d940d51afb80",
+        "dependencies": {},
+        "execute": [],
+        "package": "mkfstab",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/mkfstab.car.tar.zst",
+        "version": "1.0"
+    },
+    {
+        "checksum": "ffad328be5505e7d60d0e5386022baeb7586dcf5baef09d6663174bb5b3bb15a",
+        "dependencies": {},
+        "execute": [],
+        "package": "texinfo",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/texinfo.car.tar.zst",
+        "version": "7.1"
+    },
+    {
+        "checksum": "fe6d5f925f72b2b1fb48c899bafd73ad9aa9b7a000f6bf11bbebde04a33539ee",
+        "dependencies": {},
+        "execute": [],
+        "package": "json-c",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/json-c.car.tar.zst",
+        "version": "0.9"
+    },
+    {
+        "checksum": "f7c633f5e8e8d8aecfef94156deb8325854298864bbc43d0a9a76dd93ef0a016",
+        "dependencies": {},
+        "execute": [],
+        "package": "grub",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/grub.car.tar.zst",
+        "version": "2.12"
+    },
+    {
+        "checksum": "6fbbe8e3b4aa5852fd4b84f7e03cb3b823ad13ca63952c375f8f1ec7382e95e7",
+        "dependencies": {},
+        "execute": [],
+        "package": "ca-certificates",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/ca-certificates.car.tar.zst",
+        "version": "Thu_May_14_03:12:02_2026_GMT"
+    },
+    {
+        "checksum": "5a20e0a216a81917d200774a16f3e728001b372b5470cbd78d44228abb1ea104",
+        "dependencies": {},
+        "execute": [],
+        "package": "nm",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/nm.car.tar.zst",
+        "version": "1.46.0"
+    },
+    {
+        "checksum": "207420595c9719a8c5b287dd3b5525bf583dfeaa532e01c4be4038ac3c7561df",
+        "dependencies": {},
+        "execute": [],
+        "package": "indent",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/indent.car.tar.zst",
+        "version": "2.2.13"
+    },
+    {
+        "checksum": "993f032312991ad167def5467846bbf6baea03920f5d76b65927cf2553be7487",
+        "dependencies": {},
+        "execute": [],
+        "package": "bc",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/bc.car.tar.zst",
+        "version": "1.08.2"
+    },
+    {
+        "checksum": "be3c1b0d6d25d073ee01cdefa8807593c20c170b6da858c5d8720a96beb3cef8",
+        "dependencies": {},
+        "execute": [],
+        "package": "wget2",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/wget2.car.tar.zst",
+        "version": "2.2.1"
+    },
+    {
+        "checksum": "0fd6ce4dcf39611ed2083b41a7b70460ee7e032d52ea10247eb12b553f3339c0",
+        "dependencies": {},
+        "execute": [],
+        "package": "libbsd",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libbsd.car.tar.zst",
+        "version": "0.12.2"
+    },
+    {
+        "checksum": "52722f5d84030f819519538dbff8f883b8a7a0b850fb6d7bff39d8face110e86",
+        "dependencies": {},
+        "execute": [],
+        "package": "readline",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/readline.car.tar.zst",
+        "version": "8.3"
+    },
+    {
+        "checksum": "17bd1551ca231f18b746e3c3c4b9e224cf61bf931a9bd3ddfe7f12c14d822655",
+        "dependencies": {
+            "gcc-libs": "*"
+        },
+        "execute": [
+            "echo \"    opt dep: gcc-docs - man\/info pages for gcc\""
+        ],
+        "package": "gcc",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/gcc.car.tar.zst",
+        "version": "15.2"
+    },
+    {
+        "checksum": "b096070177247d64c0efd3607eca703c9bebbc9661d8df474ccefbc6bb00b66b",
+        "dependencies": {},
+        "execute": [],
+        "package": "gcc-docs",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/gcc-docs.car.tar.zst",
+        "version": "15.2"
+    },
+    {
+        "checksum": "7f4f99592f752722fa58c709d3d4f3a65780c9b563c6c532c3cb9b5a745cb0a3",
+        "dependencies": {
+            "ncurses": "*"
+        },
+        "execute": [],
+        "package": "psmisc",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/psmisc.car.tar.zst",
+        "version": "23.7"
+    },
+    {
+        "checksum": "3c7942a94081e19f2c19e40250723e0b755adeeb4c288e70a606219368b58304",
+        "dependencies": {},
+        "execute": [],
+        "package": "pkg-config",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/pkg-config.car.tar.zst",
+        "version": "0.29.2"
+    },
+    {
+        "checksum": "907f5ef4d775ce55c38e606ea634dd954fe104a90c9b933c49d5afce4e26ae05",
+        "dependencies": {},
+        "execute": [],
+        "package": "zstd",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/zstd.car.tar.zst",
+        "version": "1.5.7"
+    },
+    {
+        "checksum": "6f247bd972ccf5e027515868e13a377454c91f40d70ed12b11b9cd526469bbfe",
+        "dependencies": {},
+        "execute": [],
+        "package": "unrtf",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/unrtf.car.tar.zst",
+        "version": "0.21.10"
+    },
+    {
+        "checksum": "6c6b4c042f394cd880f26cf22e95604bd2a9eb43e642b927ece3cf06583f1b0b",
+        "dependencies": {},
+        "execute": [],
+        "package": "findutils",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/findutils.car.tar.zst",
+        "version": "4.10.0"
+    },
+    {
+        "checksum": "6268cd3c6adf9e4e132151999019a5df6235a9f5edda75bf5bf7fc333a67f5d7",
+        "dependencies": {},
+        "execute": [],
+        "package": "ncurses",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/ncurses.car.tar.zst",
+        "version": "6.6"
+    },
+    {
+        "checksum": "70825c3f9f9034897d12937e43c699f21c5f962587020d18790aa9a8f7d3d281",
+        "dependencies": {},
+        "execute": [],
+        "package": "i3",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/i3.car.tar.zst",
+        "version": "4.25.1"
+    },
+    {
+        "checksum": "97256030efe531e4ca7503d0595ad24c4f4744081cd88ca94bf9b4d58b0720cf",
+        "dependencies": {},
+        "execute": [],
+        "package": "ireallyloverunit",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/ireallyloverunit.car.tar.zst",
+        "version": "0.1"
+    },
+    {
+        "checksum": "8f7e7f7d515e8bc91c18fc359c074fd2980d209da9c3c11c5b71f8ff33f45595",
+        "dependencies": {},
+        "execute": [],
+        "package": "autoconf",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/autoconf.car.tar.zst",
+        "version": "2.73"
+    },
+    {
+        "checksum": "10161c2ea44645234c9cfaa97733c120e97155d21e850fc02bd95c86cabfd9e0",
+        "dependencies": {
+            "mpfr": "*"
+        },
+        "execute": [],
+        "package": "mpc",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/mpc.car.tar.zst",
+        "version": "1.3.1"
+    },
+    {
+        "checksum": "694ddf8196164c85be7bfc31070d28aa82cfaad746f530443f30b2ca5b22583d",
+        "dependencies": {
+            "openssl": "*"
+        },
+        "execute": [],
+        "package": "curl",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/curl.car.tar.zst",
+        "version": "8.20.0"
+    },
+    {
+        "checksum": "036373e6fc7502e7504870faac3fb98e3ed30da2bb19789d6749eaa859f724ea",
+        "dependencies": {},
+        "execute": [],
+        "package": "help2man",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/help2man.car.tar.zst",
+        "version": "1.49.3"
+    },
+    {
+        "checksum": "bcf96f1a236bbdda9b5db8d9194896b195543031fe85f5e033dc6e8ec3a1aa27",
+        "dependencies": {},
+        "execute": [],
+        "package": "nullinitrd",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/nullinitrd.car.tar.zst",
+        "version": "1.1"
+    },
+    {
+        "checksum": "d75c3d46dc76eb1bc452d9e9ede91642c6d80943aab670967ba08787d354724b",
+        "dependencies": {},
+        "execute": [],
+        "package": "grep",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/grep.car.tar.zst",
+        "version": "3.12"
+    },
+    {
+        "checksum": "bcbbd7107248e6343ff49ea73c82d7f4c1af054ad5551342b851eefeb9f3c93b",
+        "dependencies": {},
+        "execute": [],
+        "package": "units",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/units.car.tar.zst",
+        "version": "2.23"
+    },
+    {
+        "checksum": "ae10d85d29bec7cb3ef84a6a7d47df90559c5b258f2fb983ac89df8255414450",
+        "dependencies": {},
+        "execute": [],
+        "package": "groff",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/groff.car.tar.zst",
+        "version": "1.23.0"
+    },
+    {
+        "checksum": "fd0df709b0a12a51f64ce7b6e85cc6a43330f16c3fa1d1e9e873b037bdf1c2ff",
+        "dependencies": {},
+        "execute": [],
+        "package": "brotli",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/brotli.car.tar.zst",
+        "version": "1.2.0"
+    },
+    {
+        "checksum": "5cc56c8448f918390474f296a02880a7bcc475f725b44cdfb6d112c5f88e765c",
+        "dependencies": {},
+        "execute": [],
+        "package": "make",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/make.car.tar.zst",
+        "version": "4.4.1"
+    },
+    {
+        "checksum": "3f72d07f78b2512724d4e69092678de483b0e6d9fc523a07318cc9496012fcce",
+        "dependencies": {},
+        "execute": [],
+        "package": "lvm2",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/lvm2.car.tar.zst",
+        "version": "v2_03_42"
+    },
+    {
+        "checksum": "59270387ed976edbd69742155e97c548956021853c5486547d3bf40817d7bee0",
+        "dependencies": {},
+        "execute": [],
+        "package": "sed",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/sed.car.tar.zst",
+        "version": "4.10"
+    },
+    {
+        "checksum": "3d7ecb932bfbcac1f70bbca5208992693632a7e8922367673cbac9beb7b901e8",
+        "dependencies": {},
+        "execute": [],
+        "package": "man",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/man.car.tar.zst",
+        "version": "2.13.1"
+    },
+    {
+        "checksum": "e7308e7543457e5440687ba8326a0e62d55fc189620dbd9d6c32d4094fe23c3e",
+        "dependencies": {},
+        "execute": [],
+        "package": "libsigsegv",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libsigsegv.car.tar.zst",
+        "version": "2.15"
+    },
+    {
+        "checksum": "d48ffc8706889d091c1b1e4dc5c8743996df82b6f8fdaa6a5aa5038152353c01",
+        "dependencies": {},
+        "execute": [],
+        "package": "kbd",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/kbd.car.tar.zst",
+        "version": "2.9.0"
+    },
+    {
+        "checksum": "7625838543cb76c27207b89ba0a621bae2520cab5068c851841bf4d54ffb7a9f",
+        "dependencies": {},
+        "execute": [],
+        "package": "libdnp",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libdnp.car.tar.zst",
+        "version": "1.9"
+    },
+    {
+        "checksum": "88d49f568e521dcbd5d16534d91a180195187f40bcb51fcc2ecb957cfc8d6ce6",
+        "dependencies": {},
+        "execute": [
+            "chown root:messagebus \/usr\/libexec\/dbus-daemon-launch-helper",
+            "chmod 4750 \/usr\/libexec\/dbus-daemon-launch-helper"
+        ],
+        "package": "dbus-daemon",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/dbus-daemon.car.tar.zst",
+        "version": "1.16.2"
+    },
+    {
+        "checksum": "5be60cda0551f413c3843b1cd040ea11e84c5a3ee119ca4fdd44f151512653d9",
+        "dependencies": {},
+        "execute": [],
+        "package": "runit",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/runit.car.tar.zst",
+        "version": "2.3.1"
+    },
+    {
+        "checksum": "b87c479df9854c7fcb6065aa309cb47746cfe0308b5feb1183bacd73e65afb59",
+        "dependencies": {},
+        "execute": [],
+        "package": "terminus-font",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/terminus-font.car.tar.zst",
+        "version": "4.49.1"
+    },
+    {
+        "checksum": "2f534ab58958b2b73651d06d50f59b341ce720731d000e5c6acdafe6cd98ba75",
+        "dependencies": {},
+        "execute": [],
+        "package": "doschars",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/doschars.car.tar.zst",
+        "version": "1.0.3"
+    },
+    {
+        "checksum": "7c607223e9ace70829355fa4c44c1fc902d6df18bcb8bd87f14211fe5193eb1a",
+        "dependencies": {},
+        "execute": [],
+        "package": "libpam",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libpam.car.tar.zst",
+        "version": "1.7.2"
+    },
+    {
+        "checksum": "ccf2407f53d83bdda5bb1d6ba8f3fab24193190cb19806f761d1d134da51bb01",
+        "dependencies": {},
+        "execute": [],
+        "package": "cyrus-sasl",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/cyrus-sasl.car.tar.zst",
+        "version": "2.1.28"
+    },
+    {
+        "checksum": "20ec4898c8b040a72f2b01176dba35ceb9b539edbbff6d523a8be9a4c8c57882",
+        "dependencies": {},
+        "execute": [],
+        "package": "acl",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/acl.car.tar.zst",
+        "version": "2.4.0"
+    },
+    {
+        "checksum": "8f8f6c26ae1b8348a24d0c14414378849aa1b8eec048e173878e58ce1073fce7",
+        "dependencies": {},
+        "execute": [],
+        "package": "libmd",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libmd.car.tar.zst",
+        "version": "1.2.0"
+    },
+    {
+        "checksum": "572c92cb58cdaf0acc1c53c9123daa694fe369b99b9ac434eca7811184286b05",
+        "dependencies": {},
+        "execute": [],
+        "package": "libslang",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libslang.car.tar.zst",
+        "version": "2.3.3"
+    },
+    {
+        "checksum": "886880258ebeaf36f5026e0972c2d4bc4724ab65dd5c3d68616cd8cfb424d4f9",
+        "dependencies": {},
+        "execute": [],
+        "package": "sysklogd",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/sysklogd.car.tar.zst",
+        "version": "2.5.2"
+    },
+    {
+        "checksum": "0f85746d7b145ed63f2bd5c5fe0eb1c3f6164f35ac663f7404dc9b6fc1a769af",
+        "dependencies": {},
+        "execute": [],
+        "package": "libunistring",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libunistring.car.tar.zst",
+        "version": "1.2"
+    },
+    {
+        "checksum": "63987b2eb7b1223bce1f94e93465a32c9ff91f79d9d8ef2278527edf8ef746b0",
+        "dependencies": {},
+        "execute": [],
+        "package": "libpsl",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libpsl.car.tar.zst",
+        "version": "0.23.0"
+    },
+    {
+        "checksum": "40d1a625a038ec6fe5defecad132739836e0ba49d22734d54fadca2193de29fa",
+        "dependencies": {},
+        "execute": [],
+        "package": "gperf",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/gperf.car.tar.zst",
+        "version": "3.1"
+    },
+    {
+        "checksum": "afabedc3eb9f30935ac3d633a8f8a7eccf0b60f393a7e51f45a71de9185ae7cf",
+        "dependencies": {},
+        "execute": [],
+        "package": "xz",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/xz.car.tar.zst",
+        "version": "5.8.3"
+    },
+    {
+        "checksum": "4f29bba6df8ebccf06f385cfbbb97a1ac755c1a906ce1cb254d4bdd185537cc4",
+        "dependencies": {},
+        "execute": [],
+        "package": "gettext",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/gettext.car.tar.zst",
+        "version": "0.22.5"
+    },
+    {
+        "checksum": "afbfda06d67bfac489fd05820191ac9ba4b96c0bdaf23cc7061cf63c69307609",
+        "dependencies": {},
+        "execute": [],
+        "package": "cryptsetup",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/cryptsetup.car.tar.zst",
+        "version": "2.8.7"
+    },
+    {
+        "checksum": "532bc8eae62709dfb600ebb8359e084302ef2448bebde166febcf8eefb6e86fb",
+        "dependencies": {},
+        "execute": [],
+        "package": "cpio",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/cpio.car.tar.zst",
+        "version": "2.15"
+    },
+    {
+        "checksum": "4145a3df87863e7c31a0a883d07f010c7c11d6699cf593a78171a9d1819d16a4",
+        "dependencies": {},
+        "execute": [],
+        "package": "libnl",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libnl.car.tar.zst",
+        "version": "3.12.0"
+    },
+    {
+        "checksum": "4db2a7d799161c9d3c07216fa8bb855ec221ecb3c7c76ee2a40c8126b21bb544",
+        "dependencies": {},
+        "execute": [],
+        "package": "ed",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/ed.car.tar.zst",
+        "version": "1.20.1"
+    },
+    {
+        "checksum": "5e6af2b17096445a8f026a9f4756ada73c11e6d2f7899130db645ce204ce4453",
+        "dependencies": {},
+        "execute": [],
+        "package": "gawk",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/gawk.car.tar.zst",
+        "version": "5.3.1"
+    },
+    {
+        "checksum": "443d97cbfc410dab3e4ccf64f1e9db1dcb5a8410b78bc375b88c0eafbb294c1b",
+        "dependencies": {},
+        "execute": [],
+        "package": "iwd",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/iwd.car.tar.zst",
+        "version": "3.12"
+    },
+    {
+        "checksum": "871ad1b667d209f6135c5dd125e211797ff9945234be7d4630e8e798bf74ca34",
+        "dependencies": {},
+        "execute": [],
+        "package": "linux-stable",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/linux-stable.car.tar.zst",
+        "version": "7.3.1"
+    },
+    {
+        "checksum": "ff0b4e43d9c371d6aa31e56214dbdf66c27371727ed39d467214b2f170da20e3",
+        "dependencies": {},
+        "execute": [],
+        "package": "flex",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/flex.car.tar.zst",
+        "version": "2.6.4"
+    },
+    {
+        "checksum": "a2d8feed4dc631b89aeb780e6360c67ba31bf6053632a20c0f8c3b7b852b79c1",
+        "dependencies": {},
+        "execute": [],
+        "package": "gmp",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/gmp.car.tar.zst",
+        "version": "6.3.0"
+    },
+    {
+        "checksum": "c0cee0ef26acfd2bacf9b2d1fcac409564e15ee4240fa9d7a961241f339db95c",
+        "dependencies": {},
+        "execute": [],
+        "package": "gzip",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/gzip.car.tar.zst",
+        "version": "1.13"
+    },
+    {
+        "checksum": "46534379dba8038d622a9beaa5d4bf4f260adb334c12a27a8ac5a6f68ab680c7",
+        "dependencies": {},
+        "execute": [],
+        "package": "uu-findutils",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/uu-findutils.car.tar.zst",
+        "version": "0.8.0"
+    },
+    {
+        "checksum": "2d437b11f85b91ea58b5be50f0f3f924084485f63370a245b09e751147e9dff9",
+        "dependencies": {},
+        "execute": [],
+        "package": "libmicrohttpd",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libmicrohttpd.car.tar.zst",
+        "version": "1.0.6"
+    },
+    {
+        "checksum": "0735916b8af5ae26671f38a645ab3bb9f1dd1bdaed2f09c47588cb6229d0a93c",
+        "dependencies": {},
+        "execute": [],
+        "package": "libseccomp",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libseccomp.car.tar.zst",
+        "version": "2.5.5"
+    },
+    {
+        "checksum": "fdd7c286a720489ddce7dd13d9fad13481cbc2c0ae52dc8faf90cde995f65f19",
+        "dependencies": {
+            "readline": "*"
+        },
+        "execute": [],
+        "package": "bash",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/bash.car.tar.zst",
+        "version": "5.3"
+    },
+    {
+        "checksum": "5550117aac1e6cb5f661d6f39b13017a9df8005e06a7ad4749bd958f23928082",
+        "dependencies": {},
+        "execute": [],
+        "package": "libadwaita",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libadwaita.car.tar.zst",
+        "version": "1.5.3"
+    },
+    {
+        "checksum": "e5dc98f507b710e5efec45f8d1c8d83de99cca32b94dfd605a58390a8f4e5b66",
+        "dependencies": {},
+        "execute": [],
+        "package": "ninja",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/ninja.car.tar.zst",
+        "version": "1.11.1"
+    },
+    {
+        "checksum": "aca4cf7bb0faa6215bf80d5495e65cd5328df0e6e7f132e06646942db68b2a6a",
+        "dependencies": {},
+        "execute": [],
+        "package": "zlib",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/zlib.car.tar.zst",
+        "version": "1.3.2"
+    },
+    {
+        "checksum": "5bc2ed57fc1e23e1f88115713d2283e0e42f5c93ac2cf47ea52429c3c2d05cd0",
+        "dependencies": {},
+        "execute": [],
+        "package": "glib",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/glib.car.tar.zst",
+        "version": "2.88.0"
+    },
+    {
+        "checksum": "41b7f195f6a323dac1b1166fb422bd2b1ba59bdcc20988c7236a77694d0df2b5",
+        "dependencies": {},
+        "execute": [],
+        "package": "diffutils",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/diffutils.car.tar.zst",
+        "version": "3.10"
+    },
+    {
+        "checksum": "c3225ab8d22a341931900c1c794bfa03d6b1ac7864e11a79b05ef5198bc9a36f",
+        "dependencies": {},
+        "execute": [],
+        "package": "shadow",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/shadow.car.tar.zst",
+        "version": "4.19.3"
+    },
+    {
+        "checksum": "def1b61363eb5c919856e048e470fbc8c616ca7c1d6842a0d9cbe8a8cc955a61",
+        "dependencies": {},
+        "execute": [],
+        "package": "cairo",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/cairo.car.tar.zst",
+        "version": "1.17.6"
+    },
+    {
+        "checksum": "9b86f1e6a9521b10088f7dd4ebbc3d74d470a604b0d1039458bfd779fbd34583",
+        "dependencies": {},
+        "execute": [],
+        "package": "time",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/time.car.tar.zst",
+        "version": "1.9"
+    },
+    {
+        "checksum": "5b0bb412e7eddf785b695a0a3976b543adb7e676f94523d03f3f2669fed41e5e",
+        "dependencies": {},
+        "execute": [],
+        "package": "libidn2",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libidn2.car.tar.zst",
+        "version": "2.3.7"
+    },
+    {
+        "checksum": "75c2823990b452eecc7ce08520b79d030f8c947ff7efae0b020bcf72bf7aede6",
+        "dependencies": {},
+        "execute": [],
+        "package": "fastfetch",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/fastfetch.car.tar.zst",
+        "version": "2.66.0"
+    },
+    {
+        "checksum": "57ba97c71bbb06911009f99b2eaf12f4b439e231b334e866c3d836479110a722",
+        "dependencies": {},
+        "execute": [],
+        "package": "openssl",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/openssl.car.tar.zst",
+        "version": "3.3.0"
+    },
+    {
+        "checksum": "633d85666b573ab03d1a5cd41580da83d47c588d3b1030a86d66002b49fb71f6",
+        "dependencies": {},
+        "execute": [],
+        "package": "libidn",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libidn.car.tar.zst",
+        "version": "1.43"
+    },
+    {
+        "checksum": "494c4862af48b965f5d3cd3c7667caa38bd66ce1dde46b06d31dc11abd9da562",
+        "dependencies": {},
+        "execute": [],
+        "package": "hello",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/hello.car.tar.zst",
+        "version": "2.12"
+    },
+    {
+        "checksum": "aab092869391f11b9f63a3e78aa7083f6751f16e152443088b991c273ae669e8",
+        "dependencies": {},
+        "execute": [],
+        "package": "which",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/which.car.tar.zst",
+        "version": "2.23"
+    },
+    {
+        "checksum": "aecc10137db8e91818df238b1cbaedb4487951c976c65f6ef10b94c2b4513a26",
+        "dependencies": {},
+        "execute": [],
+        "package": "lz4",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/lz4.car.tar.zst",
+        "version": "1.10.0"
+    },
+    {
+        "checksum": "505125329bfef31bb4ec334b10c3ed6f18c80b6ff1f93c9dcd5f8b609f36505e",
+        "dependencies": {},
+        "execute": [],
+        "package": "libgcrypt",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libgcrypt.car.tar.zst",
+        "version": "1.12.3"
+    }
+]
