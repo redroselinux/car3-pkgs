@@ -34,14 +34,14 @@
         "version": "3.8"
     },
     {
-        "checksum": "098afd90912d42928767ed2ddfea1e77217387b5c0f9295a81ce58387fcc76f7",
+        "checksum": "ea13c59b86a0d4b40d5c62a9ca16e24bdd1b79e2f72cf9225df449b7b7b4b456",
         "dependencies": {
             "[]": "*"
         },
         "execute": [],
         "package": "example",
         "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/example.car.tar.zst",
-        "version": "0.1"
+        "version": "1.1"
     },
     {
         "checksum": "f9a3f2e8a2bf9f0b10c28cfb069bb07f9be10dfa3941c7e09a9d0a5c6f4c8263",
