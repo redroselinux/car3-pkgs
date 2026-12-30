@@ -1079,5 +1079,11 @@
         "package": "libarchive",
         "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libarchive.car.tar.zst",
         "version": "3.8.12" 
+    },
+    {
+        "version": "2.15.4",
+        "package": "libxml2",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libxml2.car.tar.zst",
+        "checksum": "3493e362694051f249d99523d98dabb13deae6cb76fa969a08e5166faa526776"
     }
 ]
