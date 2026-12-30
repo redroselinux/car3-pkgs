@@ -707,6 +707,12 @@
         "version": "4.49.1"
     },
     {
+        "checksum": "2ec3882b1328d5762c7628c526251d86ff977d6608997983451adf7d32efd418",
+        "package": "tar",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/tar.car.tar.zst",
+        "version": "1.35"
+    },
+    {
         "checksum": "c093f785604486fce843b9516c68e2fe22c921c145bbbe2763cfe548d0a47b28",
         "dependencies": {},
         "execute": [],
