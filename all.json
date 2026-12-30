@@ -518,6 +518,14 @@
         "version": "6.6"
     },
     {
+        "checksum": "c7a5de753cf70d9ddc09d48885b90ffbb9232ebb9f0837fbb26e970652c0dbb2",
+        "dependencies": {},
+        "execute": [],
+        "package": "news-reader",
+        "url": "https:\/\/github.com\/redroselinux\/news-reader\/releases\/download\/v1.0\/news-reader.car.tar.zst",
+        "version": "1.0"
+    },
+    {
         "checksum": "62472262583d02e46f3800336dca842167186b9f8ac4abfe09c7520fff3f20aa",
         "dependencies": {},
         "execute": [],
