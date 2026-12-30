@@ -36,7 +36,8 @@
     {
         "checksum": "28439b11dfa814b18e8f0003e3a3e38194ea183e623fbb37b831a830f8b653ac",
         "package": "openssl-4-base-libs-only",
-        "version": "4.1.1"
+        "version": "4.1.1",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/openssl-4-base-libs-only.car.tar.zst"
     },
     {
         "checksum": "4a4bcfa093292d49db9bd6ee632dedec4d2932b1d992fd95c7748ff3da5074c1",
