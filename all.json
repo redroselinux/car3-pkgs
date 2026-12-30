@@ -34,6 +34,11 @@
         "version": "3.8"
     },
     {
+        "checksum": "28439b11dfa814b18e8f0003e3a3e38194ea183e623fbb37b831a830f8b653ac",
+        "package": "openssl-4-base-libs-only",
+        "version": "4.1.1"
+    },
+    {
         "checksum": "4a4bcfa093292d49db9bd6ee632dedec4d2932b1d992fd95c7748ff3da5074c1",
         "dependencies": {
             "[]": "*"
