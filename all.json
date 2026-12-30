@@ -394,7 +394,7 @@
     {
         "checksum": "6b5c1f5b349bfdc8ae473fd79cfd11893efb05dd052b04d6623ea17472610b98",
         "package": "glibc",
-        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/gzip.car.tar.zst",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/glibc.car.tar.zst",
         "version": "2.43"
     },
     {
