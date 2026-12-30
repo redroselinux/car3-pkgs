@@ -1061,5 +1061,11 @@
         "package": "sqlite3",
         "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/sqlite3.car.tar.zst",
         "version": "3.55.0"
+    },
+    {
+        "checksum": "2cc8b4f23b6c4f90c805a9f8bcaed5ed739f3428fedf1322d2782a6767862b55",
+        "package": "libarchive",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libarchive.car.tar.zst",
+        "version": "3.8.12" 
     }
 ]
