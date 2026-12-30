@@ -1049,5 +1049,11 @@
         "package": "libgcrypt",
         "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libgcrypt.car.tar.zst",
         "version": "1.12.3"
+    },
+    {
+        "checksum": "89cfb8ca30e8ff875235608f69f59f682ce059a5f275abeb08de3b794fed2e9d",
+        "package": "gcc-libs",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/gcc-libs.car.tar.zst",
+        "versoion": "15.2.0"
     }
 ]
