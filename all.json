@@ -672,7 +672,7 @@
             "chown root:messagebus \/usr\/libexec\/dbus-daemon-launch-helper",
             "chmod 4750 \/usr\/libexec\/dbus-daemon-launch-helper"
         ],
-        "package": "dbus-daemon",
+        "package": "dbus",
         "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/dbus-daemon.car.tar.zst",
         "version": "1.16.2"
     },
