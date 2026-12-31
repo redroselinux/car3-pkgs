@@ -1085,5 +1085,11 @@
         "package": "libxml2",
         "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/libxml2.car.tar.zst",
         "checksum": "3493e362694051f249d99523d98dabb13deae6cb76fa969a08e5166faa526776"
+    },
+    {
+        "version": "0.8.0",
+        "package": "uu-coreutils",
+        "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/uu-coreutils.car.tar.zst",
+        "checksum": "400c270166a13ccf3674b0ce36b755d1af80c1c63b0bbc3ce65b3e124eff949c"
     }
 ]
