@@ -1069,7 +1069,7 @@
         "version": "15.2.0"
     },
     {
-        "checksum": "23b420ccee64be5056c249822752f53ab2461031d67c720b77818c3943546eec",
+        "checksum": "cd02fed0bb4621d46d0a2861f7c9b515b16f7e9025a413556cba4ec8ecf7d226",
         "package": "sqlite3",
         "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/sqlite3.car.tar.zst",
         "version": "3.55.0"
