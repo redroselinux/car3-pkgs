@@ -404,10 +404,10 @@
         "version": "2.12"
     },
     {
-        "checksum": "dfada1f12c0e409044f13a05cce8b30da73ec990f31c22b2a3f6cf27870c1460",
+        "checksum": "6b5c1f5b349bfdc8ae473fd79cfd11893efb05dd052b04d6623ea17472610b98",
         "package": "glibc",
         "url": "https:\/\/raw.githubusercontent.com\/redroselinux\/car3-pkgs\/refs\/heads\/main\/4.0-packages\/\/glibc.car.tar.zst",
-        "version": "2.44"
+        "version": "2.43"
     },
     {
         "checksum": "0b90f8d096fef6d074f2e00d7d95659c4710c6a3addabf9ea1279a1c6ef7da8b",
