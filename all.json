@@ -230,7 +230,7 @@
         "version": "2.70"
     },
     {
-        "checksum": "3688b295a785a4392ad822be6c89d3ee9ea971f137aa9bd5c263f00441f635ba",
+        "checksum": "bb7c4ea2ef5c5c99a320434a3589f66bff79b7586d0a669375b864315ae46219",
         "dependencies": {},
         "execute": [],
         "package": "nano",
